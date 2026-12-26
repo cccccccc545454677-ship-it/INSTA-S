@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><title>INSTA S</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar"><div class="brand"><span class="brand-mark">◎</span><span>INSTA S</span></div><div class="top-actions"><button aria-label="پیام‌ها">✉</button><button aria-label="اعلان‌ها">♡</button></div></header>
+    <main>
+      <section class="welcome" id="welcome">
+        <div class="logo">◎</div><h1>به INSTA S خوش آمدید</h1><p>با دوستانت ارتباط بگیر، لحظه‌هایت را به اشتراک بگذار.</p>
+        <form id="login-form"><label for="username">نام کاربری عددی</label><input id="username" inputmode="numeric" pattern="[0-9]+" placeholder="مثلاً 123456" required><label for="password">رمز عبور</label><input id="password" type="password" placeholder="رمز عبور" required><button class="primary" type="submit">ورود نمایشی</button></form>
+        <small>نسخه نمایشی اولیه — ورود هنوز به سرور متصل نیست.</small>
+      </section>
+      <section id="social" hidden>
+        <div class="stories-head"><h2>استوری‌ها</h2><button id="add-story">＋ استوری من</button></div>
+        <div class="stories" id="stories"><div class="story own"><span>＋</span><small>استوری شما</small></div><div class="story"><span>م</span><small>مینا</small></div><div class="story"><span>ع</span><small>علی</small></div><div class="story"><span>س</span><small>سارا</small></div><div class="story"><span>ا</span><small>امیر</small></div></div>
+        <div class="feed-head"><h2>صفحه اصلی</h2><button id="new-post">＋ پست جدید</button></div>
+        <div id="feed" class="feed"><article class="post"><div class="post-user"><div class="avatar">م</div><b>مینا</b><span>• ۲ ساعت پیش</span></div><div class="post-image">INSTA S</div><div class="post-actions"><button class="like">♡ پسندیدن</button><button class="comment">◯ دیدگاه</button><button>↗ اشتراک</button></div><p><b>مینا</b> اولین پست در INSTA S ✨</p></article></div>
+      </section>
+    </main>
+    <nav class="bottom-nav"><button>⌂<small>خانه</small></button><button>⌕<small>جست‌وجو</small></button><button id="nav-create">＋<small>ایجاد</small></button><button>♡<small>فعالیت</small></button><button>◉<small>پروفایل</small></button></nav>
+  </div>
+  <script src="app.js"></script>
+</body></html>
