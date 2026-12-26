@@ -11,8 +11,14 @@
     <main>
       <section class="welcome" id="welcome">
         <div class="logo">◎</div><h1>به INSTA S خوش آمدید</h1><p>با دوستانت ارتباط بگیر، لحظه‌هایت را به اشتراک بگذار.</p>
-        <form id="login-form"><label for="username">نام کاربری عددی</label><input id="username" inputmode="numeric" pattern="[0-9]+" placeholder="مثلاً 123456" required><label for="password">رمز عبور</label><input id="password" type="password" placeholder="رمز عبور" required><button class="primary" type="submit">ورود نمایشی</button></form>
-        <small>نسخه نمایشی اولیه — ورود هنوز به سرور متصل نیست.</small>
+        <div class="auth-tabs"><button type="button" class="active" data-mode="login">ورود</button><button type="button" data-mode="register">ساخت حساب</button></div>
+        <form id="auth-form">
+          <label for="username">نام کاربری عددی</label><input id="username" inputmode="numeric" pattern="[0-9]+" autocomplete="username" placeholder="مثلاً 123456" required>
+          <label for="password">رمز عبور</label><input id="password" type="password" autocomplete="current-password" placeholder="رمز عبور" required>
+          <div id="confirm-wrap" hidden><label for="confirm-password">تکرار رمز عبور</label><input id="confirm-password" type="password" autocomplete="new-password" placeholder="رمز را دوباره وارد کنید"></div>
+          <button class="primary" id="auth-submit" type="submit">ورود نمایشی</button>
+        </form>
+        <small id="auth-note">نسخه نمایشی — حساب‌ها هنوز روی سرور ساخته نمی‌شوند.</small>
       </section>
       <section id="social" hidden>
         <div class="stories-head"><h2>استوری‌ها</h2><button id="add-story">＋ استوری من</button></div>
